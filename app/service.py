@@ -21,7 +21,7 @@ class MatriculaService:
         if len(matricula_data.placa) < 4 or matricula_data.placa[3] != "-":
             raise HTTPException(
                 status_code=status.HTTP_400_BAD_REQUEST,
-                detail="La placa debe contener un guion (-) en la cuarta posición"
+                detail="El simbolo (-) debe ir despues de los 3 primeros caracteres"
             )
 
 
